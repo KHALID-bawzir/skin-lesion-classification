@@ -1,0 +1,17 @@
+cd /mnt/c/Users/PC_KH/Anaconda_Projects_jupyter/TL/SkinLesion_Classification
+
+cat > .gitignore << 'EOF'
+.ipynb_checkpoints/
+__pycache__/
+
+data/
+outputs/models/
+
+*.h5
+*.keras
+*.weights.h5
+*.pt
+*.pth
+*.npy
+*.zip
+EOF
